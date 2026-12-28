@@ -55,7 +55,7 @@ flowchart LR
 - **Gozar Releases:** [theholecore/gozar/releases](https://github.com/theholecore/gozar/releases)
 - **thehole Releases:** [theholecore/thehole/releases](https://github.com/theholecore/thehole/releases)
 - **Engineering Roadmap:** [docs/roadmap/README.md](https://github.com/theholecore/gozar/blob/production/docs/roadmap/README.md)
-- **Security Advisories:** [Gozar](https://github.com/theholecore/gozar/security/advisories/new) · [thehole](https://github.com/theholecore/thehole/security/advisories/new)
+- **Security Policies:** [Gozar](https://github.com/theholecore/gozar/security/policy) · [thehole](https://github.com/theholecore/thehole/security/policy)
 
 ---
 
