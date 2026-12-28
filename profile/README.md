@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/theholecore/gozar/master/.github/assets/banner.png" alt="Gozar Control Plane" width="49%">
-  <img src="https://raw.githubusercontent.com/theholecore/thehole/master/.github/assets/banner.png" alt="thehole Proxy Core" width="49%">
+  <img src="https://raw.githubusercontent.com/theholecore/gozar/production/.github/assets/banner.png" alt="Gozar Control Plane" width="49%">
+  <img src="https://raw.githubusercontent.com/theholecore/thehole/production/.github/assets/banner.png" alt="thehole Proxy Core" width="49%">
 </p>
 
 <h1 align="center">theholecore</h1>
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/theholecore/gozar/master/.github/assets/showcase.png" alt="Gozar Interface Showcase" width="880">
+  <img src="https://raw.githubusercontent.com/theholecore/gozar/production/.github/assets/showcase.png" alt="Gozar Interface Showcase" width="880">
 </p>
 
 ---
@@ -54,7 +54,7 @@ flowchart LR
 
 - **Gozar Releases:** [theholecore/gozar/releases](https://github.com/theholecore/gozar/releases)
 - **thehole Releases:** [theholecore/thehole/releases](https://github.com/theholecore/thehole/releases)
-- **Engineering Roadmap:** [docs/roadmap/README.md](https://github.com/theholecore/gozar/blob/master/docs/roadmap/README.md)
+- **Engineering Roadmap:** [docs/roadmap/README.md](https://github.com/theholecore/gozar/blob/production/docs/roadmap/README.md)
 - **Security Advisories:** [Gozar](https://github.com/theholecore/gozar/security/advisories/new) · [thehole](https://github.com/theholecore/thehole/security/advisories/new)
 
 ---
